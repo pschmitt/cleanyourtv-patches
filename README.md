@@ -1,5 +1,8 @@
 # cleanyourtv-patches
 
+> Maintained as a fork now: the [`wolfgang` branch of pschmitt/cleanyourtv](https://github.com/pschmitt/cleanyourtv/tree/wolfgang)
+> carries these patches on a current upstream, with APKs in its releases. This collection is no longer updated.
+
 A few small patches for the [Clean Your TV](https://github.com/Gathin23/cleanyourtv) launcher, kept as a patch
 collection and not as a fork: `git am` them on top of upstream, build as usual, install.
 Made for a Google TV Streamer; the patches are small and touch only the launcher's Home screen.
